@@ -17,7 +17,7 @@ For optional browser checks, run `pip install playwright`, `python -m playwright
 
 ## GitHub Pages
      
-Publish the root of the `gh-pages` branch. Under repository **Settings → Pages**, choose **Deploy from a branch**, select **gh-pages** and **/(root)**, then **Save**. The intended URL is https://ahmedfaizan931star-dev.github.io/ahmedfaizan931star-dev/. The publish branch contains the generated static files and `.nojekyll`, not the dependency tree. For future revisions, build with `SITE_URL=https://ahmedfaizan931star-dev.github.io/ahmedfaizan931star-dev/ npm run build`, then publish only the contents of `dist` to the same branch, including `.nojekyll`.
+Publish the root of the `gh-pages` branch. Under repository **Settings → Pages**, choose **Deploy from a branch**, select **gh-pages** and **/(root)**, then **Save**. After the profile repository is renamed to `faizanloop`, the expected project site URL is https://faizanloop.github.io/faizanloop/. Confirm the deployed URL in Settings → Pages before publishing. The publish branch contains the generated static files and `.nojekyll`, not the dependency tree. For future revisions, build with `SITE_URL=https://faizanloop.github.io/faizanloop/ npm run build`, then publish only the contents of `dist` to the same branch, including `.nojekyll`.
      
 ## Search metadata
 
