@@ -1,8 +1,8 @@
 ![Faizan — independent software developer and AI product builder](assets/faizan-profile-banner.svg)
 
-I’m **Faizan**, a self-taught software developer from Pakistan. I build AI-powered products, mobile apps and interactive web experiences, from the first prototype to deployment.
+I’m **Faizan** ([@faizanloop](https://github.com/faizanloop)), a self-taught software developer from Pakistan. I build AI-powered products, mobile apps and interactive web experiences, from the first prototype to deployment.
 
-[ArtifactLoop](https://artifactloop.vercel.app/) · [3D portfolio](https://ahmedfaizan931star-dev.github.io/ahmedfaizan931star-dev/) · [Work with me](https://www.fiverr.com/s/qbbxeDg)
+[ArtifactLoop](https://artifactloop.vercel.app/) · [3D portfolio source](README.portfolio.md) · [Work with me](https://www.fiverr.com/s/qbbxeDg)
 
 ## What I’m building
 
@@ -12,10 +12,10 @@ I’m **Faizan**, a self-taught software developer from Pakistan. I build AI-pow
 
 | Project | What it does |
 | :--- | :--- |
-| [ScanMate AI Pro](https://github.com/ahmedfaizan931star-dev/ScanMate-AI-pro-9.3) | Offline-first Android scanner with OCR, PDF export and document editing. |
-| [100 Website Templates](https://github.com/ahmedfaizan931star-dev/10-business) | Searchable gallery of editable website starters across five web frameworks. |
-| [Vetra](https://github.com/ahmedfaizan931star-dev/vetra) | Interactive WebGL browser games and touch-friendly experiments. |
-| [Portfolio](https://github.com/ahmedfaizan931star-dev/Portfolio) | Project case studies, app screenshots and resources for clients. |
+| [ScanMate AI Pro](https://github.com/faizanloop/ScanMate-AI-pro-9.3) | Offline-first Android scanner with OCR, PDF export and document editing. |
+| [100 Website Templates](https://github.com/faizanloop/10-business) | Searchable gallery of editable website starters across five web frameworks. |
+| [Vetra](https://github.com/faizanloop/vetra) | Interactive WebGL browser games and touch-friendly experiments. |
+| [Portfolio](https://github.com/faizanloop/Portfolio) | Project case studies, app screenshots and resources for clients. |
 
 ## My development focus
 
@@ -31,7 +31,7 @@ I care about performance, clarity, accessibility and turning ideas into software
 
 I’m open to Android app projects, web development, landing pages and AI-enabled prototypes.
 
-[View my portfolio](https://ahmedfaizan931star-dev.github.io/ahmedfaizan931star-dev/) · [Hire me on Fiverr](https://www.fiverr.com/s/qbbxeDg) · [Silicon Signal on YouTube](https://www.youtube.com/@siliconsignalpk)
+[View my portfolio repository](https://github.com/faizanloop/Portfolio) · [Hire me on Fiverr](https://www.fiverr.com/s/qbbxeDg) · [Silicon Signal on YouTube](https://www.youtube.com/@siliconsignalpk)
 
 ---
 
