@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Faizan — software developer and AI product builder</title><desc id="desc">Minimal charcoal and mint developer profile header.</desc>
+<defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#c1d1c8" stroke-opacity=".08"/></pattern><clipPath id="clip"><rect width="1200" height="360" rx="20"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1200" height="360" fill="#111815"/><rect x="680" width="520" height="360" fill="url(#grid)"/>
+<path d="M950 -90L1260 120 1090 430 780 220Z" fill="#192923" stroke="#67e1ad" stroke-opacity=".25" stroke-width="2"/>
+<path d="M866 89H1077L1034 142H927V167H1020L980 217H927V282H866Z" fill="#dce9e3"/>
+<path d="M1041 184L1092 126H1143L1092 184 1143 243H1092Z" fill="#80e5b7"/>
+<rect x="54" y="49" width="10" height="10" rx="5" fill="#80e5b7"/>
+<text x="76" y="59" fill="#92d4b2" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">INDEPENDENT DEVELOPER</text>
+<text x="50" y="163" fill="#f4f8f5" font-family="Arial,sans-serif" font-size="100" font-weight="700" letter-spacing="-5">Faizan.</text>
+<text x="55" y="215" fill="#b6c7bf" font-family="Arial,sans-serif" font-size="25">Building useful software with AI.</text>
+<path d="M55 253H632" stroke="#33473d"/>
+<text x="55" y="293" fill="#a6b7ae" font-family="Arial,sans-serif" font-size="17" letter-spacing="1">ARTIFACTLOOP  /  ANDROID  /  WEB</text>
+<rect x="1" y="1" width="1198" height="358" rx="20" fill="none" stroke="#51655a" stroke-width="2"/></g></svg>
